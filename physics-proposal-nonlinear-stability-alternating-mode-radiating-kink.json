@@ -1,0 +1,22 @@
+{
+  "id": "nonlinear-stability-alternating-mode-radiating-kink",
+  "title": "Uniform nonlinear stability of the alternating mode on a radiating kink",
+  "statement": "Consider the real fields (phi, psi, z) governed by the Hamiltonian wave equations u_tt - u_xx + partial_u V = 0, where u belongs to {phi, psi, z}, and V is the following potential:\n\nV = (phi^2 - 1)^2/2 + (w - 2 + 6 phi^2) psi^2/2 + (w - 2 - Delta_6 + 6 phi^2) z^2/2 + (psi^4 + 6 psi^2 z^2 + z^4)/4 + (psi^6 + 15 psi^4 z^2 + 15 psi^2 z^4 + z^6)/6.\n\nFix w = 5/4. Define K(d) = cos(0.18575 d + 0.16250)/(1 + d^1.8), kappa_j = sum_{d=1}^{11} K(d) cos(2 pi j d/12), and Delta_6 = kappa_0 - kappa_6. Thus Delta_6 is approximately 1.151977212 and gamma_6 = w - Delta_6 is approximately 0.098022788.\n\nSet epsilon = 0.1, f(x) = sqrt(3/4) sech^2(x), and g(x) = sqrt(3/2) sech(x) tanh(x). For each small positive delta, use initial data phi(0,x) = tanh(x) + epsilon g(x), phi_t(0,x) = 0, psi(0,x) = 0, psi_t(0,x) = -sqrt(w) epsilon f(x), z(0,x) = delta f(x)/sqrt(gamma_6), and z_t(0,x) = 0.\n\nLet (phi_0, psi_0, 0) be the solution with the same phi and psi data and delta = 0. Define D_delta(t) as the H1 x L2 distance between the perturbed and background solutions, minimized over a common spatial translation.\n\nDetermine whether there exist constants C and delta_0 greater than zero such that every 0 < delta < delta_0 gives a global solution satisfying sup_{t >= 0} D_delta(t) <= C delta, or whether there are sequences delta_n tending to zero and t_n tending to infinity for which D_delta_n(t_n)/delta_n tends to infinity.\n\nThis problem concerns the explicitly specified conditional A11-to-RP model. It does not assume that the strict FIN kernel derives the imposed local coefficients.",
+  "why_open": "The research record is conditional on the A11 uniform-mode embedding. It establishes static linear positivity of the omitted j=6 channel and measures finite-time amplification on a radiating two-field background. The extended linearized run reaches a maximum gain near t=116.5 and declines by t=200. The signed work budget attributes most of the change to the Phi background. These are controlled numerical observations, not rigorous error bounds. The existing runs do not include finite-amplitude back-reaction. The current research status explicitly leaves nonlinear stability open and identifies finite-amplitude back-reaction as the next step. No nonlinear all-time theorem or instability construction is claimed.",
+  "references": [
+    "https://github.com/hyconiek/Fractal-Nadsoliton-Theory/blob/main/fin_core_state_map_bridge_20261113/REPORT_EN.md",
+    "https://github.com/hyconiek/Fractal-Nadsoliton-Theory/blob/main/fin_transverse_kink_stability_20261113/REPORT_EN.md",
+    "https://github.com/hyconiek/Fractal-Nadsoliton-Theory/blob/main/fin_transverse_radiating_20261113/REPORT_EN.md",
+    "https://github.com/hyconiek/Fractal-Nadsoliton-Theory/blob/main/fin_transverse_horizon_20261113/RESULTS.md",
+    "https://github.com/hyconiek/Fractal-Nadsoliton-Theory/blob/main/fin_transverse_work_budget_20261113/RESULTS.md",
+    "https://github.com/hyconiek/Fractal-Nadsoliton-Theory/blob/main/FIN_RESEARCH_STATUS_20261104.md"
+  ],
+  "fields": [
+    "Nonlinear Dynamics & Chaos",
+    "Mathematical Physics"
+  ],
+  "verify": "review",
+  "verify_note": "Submit a rigorous proof of the uniform-in-time bound or a rigorous counterexample to it, including global well-posedness, translation modulation and justified energy estimates. Independent reviewers check the argument; acceptance means reviewed, not formally proved by Lean or empirically confirming FIN.",
+  "year": 2026,
+  "proposer": "KrzyZuch"
+}
